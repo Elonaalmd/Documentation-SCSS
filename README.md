@@ -1,4 +1,4 @@
-# Documentation CSS Avancé - Elona Almeida
+# Documentation CSS Avancé - Elona 
 
 ## Introduction
 
@@ -45,7 +45,7 @@ Si cela n'est pas assez parlant, voici un exemple en image :
 
 ![Exemple de nommage BEM](assets/Images/BEM.png)
 
-Comme vous pouvez le voir sur la capture d'écran, le nommage des classes est beaucoup plus précis et d'un coup d'oeil quelqu'un qui est extérieur au projet et qui doit venir passer derrière vous. 
+Comme vous pouvez le voir sur la capture d'écran, le nommage des classes est beaucoup plus précis et d'un coup d'oeil quelqu'un qui est extérieur au projet et qui doit venir passer derrière vous.
 
 ---
 
@@ -214,7 +214,6 @@ Encore une fois elle se définit grâce à un  `@`.
 On va venir faire une boucle sur les paramètre de la list `$couleurs`. 
 
 
-
 ---
 
 ### Les fonctions
@@ -282,4 +281,4 @@ Et une fois l'installation faite, nous allons pouvoir mettre la dernière comman
 
 ---
 
-**Documentation écrite par Elona Almeida.**
+**Documentation écrite par Elona.**
